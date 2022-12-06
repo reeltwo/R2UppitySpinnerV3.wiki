@@ -4,7 +4,7 @@
 
 ## Uppity board
 
-![Uppity](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Uppity.jpg)
+![Uppity](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Uppity.png)
 
 ## Rotary board
 
