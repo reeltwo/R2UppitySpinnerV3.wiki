@@ -7,6 +7,8 @@
 ![Uppity](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Uppity.png)
 
 * ABC Logic is 5 pins. Starting from the top: Ground - A - B - C - Ground
+* Serial header can only receive. There are two headers to allow you to daisy chain devices. 
+* Do NOT supply 5V to the board. Power should only be applied to the board via the 12V terminal or the USB connector.
 
 ## Rotary board
 
