@@ -13,3 +13,27 @@
 ## Step #1
 
 ![Step1](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step1.jpg)
+
+## Step #2
+
+![Step2](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step2.jpg)
+
+## Step #3
+
+![Step3](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step3.jpg)
+
+## Step #4
+
+![Step4](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step4.jpg)
+
+## Step #5
+
+![Step5](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step5.jpg)
+
+## Step #6
+
+![Step6](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step6.jpg)
+
+## Step #7
+
+![Step7](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step7.jpg)
