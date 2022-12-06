@@ -6,6 +6,8 @@
 
 ![Uppity](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Uppity.png)
 
+* ABC Logic is 5 pins. Starting from the top: Ground - A - B - C - Ground
+
 ## Rotary board
 
 ![Rotary](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Rotary.jpg)
