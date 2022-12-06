@@ -8,7 +8,7 @@
 
 * ABC Logic is 5 pins. Starting from the top: Ground - A - B - C - Ground
 * Serial header can only receive. There are two headers to allow you to daisy chain devices. 
-* Do NOT supply 5V to the board. Power should only be applied to the board via the 12V terminal or the USB connector.
+* Do NOT supply 5V to the board. Power should only be applied to the board via the 12V terminal or the USB connector. The Uppity board can supply 5V 5A to other boards. Two extra screw terminals are provided should you wish to use them.
 
 ## Rotary board
 
