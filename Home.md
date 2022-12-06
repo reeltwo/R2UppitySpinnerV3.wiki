@@ -61,7 +61,7 @@
 ![Calibration](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/gifs/psc.gif)
 
 * Open a Serial Terminal on your computer and connect at 115200 baud to the board.
-* Type #PSC
+* Type #PSC and hit Enter
 * If the board responds with Invalid. Try again.
 
 [![Calibration](https://i.vimeocdn.com/video/1562251310-677779490366f67cc1164a10624823a7ebb599adc6b72c53742bd9929c1a936f-d?mw=1000&mh=1778&q=70)](https://vimeo.com/778424001)
