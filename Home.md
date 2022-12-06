@@ -64,4 +64,4 @@
 * Type #PSC
 * If the board responds with Invalid. Try again.
 
-[![Calibration](https://player.vimeo.com/video/778424001?h=ed19fad0b6)](https://vimeo.com/778424001)
+[![Calibration](https://i.vimeocdn.com/video/1562251310-677779490366f67cc1164a10624823a7ebb599adc6b72c53742bd9929c1a936f-d?mw=1000&mh=1778&q=70)](https://vimeo.com/778424001)
