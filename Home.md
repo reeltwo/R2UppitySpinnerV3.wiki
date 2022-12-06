@@ -65,3 +65,10 @@
 * If the board responds with Invalid. Try again.
 
 [![Calibration](https://i.vimeocdn.com/video/1562251310-677779490366f67cc1164a10624823a7ebb599adc6b72c53742bd9929c1a936f-d?mw=1000&mh=1778&q=70)](https://vimeo.com/778424001)
+
+## Commands
+
+![PS0](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/gifs/ps0.gif)
+
+* Now you should be able to send it commands like :PS0
+* For full list of commands check-out https://github.com/reeltwo/R2UppitySpinnerV3
