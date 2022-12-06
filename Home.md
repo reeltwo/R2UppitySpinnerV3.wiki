@@ -18,32 +18,50 @@
 
 ![Step1](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step1.jpg)
 
+* Secure your 12V supply wire using the screw terminal. Not powered.
+
 ## Step #2
 
 ![Step2](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step2.jpg)
+
+* Connect the USB cable to the board. Leave the other end of the USB cable disconnected.
 
 ## Step #3
 
 ![Step3](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step3.jpg)
 
+* Using one screw gently tighten the board so that it stands straight. Do NOT over tighten the screw. The USB cable can torque the board and break some solder joints.
+
 ## Step #4
 
 ![Step4](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step4.jpg)
+
+* Connect the ribbon cable
 
 ## Step #5
 
 ![Step5](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step5.jpg)
 
+* Connect the top/bottom limit switches
+
 ## Step #6
 
 ![Step6](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step6.jpg)
+
+* Connect the lifter motor as marked on the board. White wire on top. Red wire on bottom.
 
 ## Step #7
 
 ![Step7](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step7.jpg)
 
+* Connect the other end of the USB cable to your computer and connect your 12V supply.
+
 ## Calibration
 
 ![Calibration](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/gifs/psc.gif)
+
+* Open a Serial Terminal on your computer and connect at 115200 baud to the board.
+* Type #PSC
+* If the board responds with Invalid. Try again.
 
 [![Calibration](https://vimeo.com/778424001)](https://vimeo.com/778424001)
