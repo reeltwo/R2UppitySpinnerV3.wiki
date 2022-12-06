@@ -37,3 +37,7 @@
 ## Step #7
 
 ![Step7](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/Step7.jpg)
+
+## Calibration
+
+![Calibration](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/gifs/psc.gif)
