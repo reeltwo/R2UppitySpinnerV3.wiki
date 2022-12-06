@@ -42,4 +42,4 @@
 
 ![Calibration](https://raw.githubusercontent.com/reeltwo/R2UppitySpinnerV3/main/images/gifs/psc.gif)
 
-![Calibration](https://vimeo.com/778424001)
+[![Calibration](https://vimeo.com/778424001)](https://vimeo.com/778424001)
